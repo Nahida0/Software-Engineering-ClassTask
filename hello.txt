@@ -1,0 +1,4 @@
+Git is a distributed version control system.
+It tracks changes in source code during software development.
+It allows multiple developers to collaborate on the same project.
+Git is widely used for version management in the industry.
